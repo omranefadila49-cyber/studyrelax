@@ -1,0 +1,8 @@
+Privacy Policy — StudyRelax (Demo)
+
+This demo site stores only local notes in the user's browser (localStorage).
+No personal data is collected or sent to servers in this demo package.
+For a published version, you must add a full privacy policy describing:
+- What data is collected
+- How data is stored and protected
+- Third-party services (analytics, ads) and their privacy links

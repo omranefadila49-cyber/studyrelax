@@ -1,0 +1,5 @@
+StudyRelax — organise your study and relax with focus music.
+Short: Simple study planner + focus timer + relaxing sounds.
+Full description:
+StudyRelax helps you plan your day, summarise lessons and focus with a Pomodoro timer.
+Includes a Relax section with focus music and a smart assistant demo.

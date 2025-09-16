@@ -1,0 +1,22 @@
+:root{
+  --bg:#f7fbff; --card:#ffffff; --accent:#6aa6ff; --text:#0b2545;
+}
+body[data-theme="dark"]{ --bg:#0f1720; --card:#111827; --accent:#7c3aed; --text:#e6eef8;}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0;background:var(--bg);color:var(--text);direction:rtl;}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:linear-gradient(90deg,var(--card),transparent);box-shadow:0 1px 4px rgba(0,0,0,0.06);}
+.brand h1{margin:0;font-size:20px}
+.controls{display:flex;gap:8px;align-items:center}
+.search-area{padding:18px;display:flex;flex-direction:column;gap:8px}
+#search{padding:12px;border-radius:10px;border:1px solid #ddd;font-size:16px}
+.quick-actions button{margin-right:6px;padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+.dashboard{padding:12px}
+.cards{display:flex;gap:10px;flex-wrap:wrap}
+.card{background:var(--card);padding:12px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.05);min-width:120px}
+.notes{padding:12px}
+#note{width:100%;min-height:80px;padding:10px;border-radius:8px;border:1px solid #ddd}
+.relax{padding:12px}
+.assistant{padding:12px}
+#assistantInput{width:100%;min-height:80px;padding:10px;border-radius:8px;border:1px solid #ddd}
+#assistantOutput{white-space:pre-wrap;background:var(--card);padding:10px;border-radius:8px;margin-top:8px}
+.footer-note{padding:14px;font-size:13px;color:#555}
+button{font-size:14px}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>StudyRelax — Demo</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1 id="brand-title">StudyRelax</h1>
+    <p id="tagline">موسيقاك، دراستك، مستقبلك ✨</p>
+  </div>
+  <div class="controls">
+    <select id="lang">
+      <option value="en">English</option>
+      <option value="ar" selected>العربية</option>
+      <option value="fr">Français</option>
+    </select>
+    <button id="themeBtn">Toggle Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="search-area">
+    <input id="search" placeholder="ابحث هنا... (جرب: 'خلاصة درس')" />
+    <div class="quick-actions">
+      <button id="summarize">لخّص الدرس</button>
+      <button id="mindmap">حوّل لمخطط ذهني</button>
+    </div>
+  </section>
+
+  <section class="dashboard">
+    <h2>لوحة اليوم</h2>
+    <div class="cards">
+      <div class="card">مهام اليوم: 3</div>
+      <div class="card">جلسات اليوم: 2</div>
+      <div class="card">وقت التركيز: 50 دقيقة</div>
+    </div>
+  </section>
+
+  <section class="notes">
+    <h2>الملاحظات</h2>
+    <textarea id="note" placeholder="اكتب ملاحظة..."></textarea>
+    <button id="saveNote">حفظ الملاحظة</button>
+    <ul id="notesList"></ul>
+  </section>
+
+  <section class="relax">
+    <h2>موسيقى الاسترخاء</h2>
+    <p>مقاطع تجريبية موجودة كباقيْن (placeholders).</p>
+    <ul>
+      <li>Rain (sample_track_rain.mp3)</li>
+      <li>Ocean (sample_track_ocean.mp3)</li>
+      <li>Lo-fi (sample_track_lofi.mp3)</li>
+    </ul>
+    <p>في النسخة الكاملة يمكن مزج المسارات وتعديل الصوت.</p>
+  </section>
+
+  <section class="assistant">
+    <h2>المساعد الذكي</h2>
+    <p>اكتب سؤالاً أو ألصق درساً وسيقوم المساعد بتلخيصه (تجريبي هنا).</p>
+    <textarea id="assistantInput" placeholder="ألصق هنا نص الدرس..."></textarea>
+    <button id="assistantRun">تشغيل المساعد</button>
+    <div id="assistantOutput"></div>
+  </section>
+
+  <section class="footer-note">
+    <p>هذه نسخة تجريبية محلية - يمكنك رفع الملفات كاملة إلى GitHub Pages أو Netlify لنشرها مجاناً.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
